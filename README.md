@@ -41,8 +41,3 @@
 
 - ✈️ **[Travel & Tours](https://github.com/abhinandan130/VT-Travels)**: Deployed Django web application
 - 🌐 **[Portfolio](https://abhinandan-naik-portfolio-one.vercel.app)**: Personal portfolio built with React
-
-## 📊 GitHub Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=abhinandan130&show_icons=true&theme=dark&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abhinandan130&layout=compact&theme=dark&hide_border=true)
