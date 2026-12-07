@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Abhinandan Naik (Harry)
+# 👋 Hi, I'm Abhinandan Naik
 
 💻 Backend Developer at **HourlyRecruit Tech Labs**, Bengaluru, India
 
